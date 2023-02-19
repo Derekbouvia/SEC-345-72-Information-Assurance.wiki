@@ -16,14 +16,15 @@
 - This bias is where a person surrounds themselves with like-minded people because of similarities
 ### Contrast Effect
 -
-### Motivational Bias
-- This Bias seperates what a person says or does from what they believe
-### 
+### Attribution Bias
 - 
+### Confirmation Bias
+-
+### Conformity Bias
 - 
-- 
-- 
-- 
+
+
+
 
 # Risk Management
 
