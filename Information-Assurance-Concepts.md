@@ -15,5 +15,25 @@
 
 ## Risk Management Framework
 
-## Decription
+- Description goes here
+
+## Seven Steps
+
+### Step 1
+
+- 
+
+### Step 2
+ 
+-
+### Step 3
+
+-
+
+-
+
+-
+
+-
+
 
