@@ -40,14 +40,12 @@
  -
 ### 3) Organization
 -
-### 4) Organizationally-Tailored
-Control Baselines and
-Cybersecurity Framework
-Profiles
+### 4) Organizationally-Tailored Control Baselines and
+Cybersecurity Framework Profiles
 -
-### 5)
+### 5) Common Control Identification
 -
-### 6)
+### 6) Impact-Level Prioritization
 -
-### 7)
+### 7) Continuous Monitoring Strategy - Organization
 - 
