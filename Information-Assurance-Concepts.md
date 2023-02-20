@@ -37,7 +37,7 @@
 ### Step 1) Prepare
 - The objective here is to carry out crucial tasks to help the organization get ready to manage security and privacy threats at the organizational, mission, and informational system levels.
 ### Prepare Tasks
-- 
+- Identify individuals and assign key roles to execute the RMF
 ### Step 2) Categorize
 - Serves to inform organizational risk management processes and tasks by identifying the negative effects on organizational operations and assets, other organizations, people, and the nation with regard to loss of CIA (Confidentiality, Integrity, Availability) of organizational systems as well as information processed, stored, and transmitted by those systems.
 ### Prepare Tasks
