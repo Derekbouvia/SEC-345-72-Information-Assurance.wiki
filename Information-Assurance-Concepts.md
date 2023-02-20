@@ -34,11 +34,11 @@
 
 ## Appendix E
 
-### 1) Prepare
+### Step 1) Prepare
 - 
-###      Prepare Tasks
+### Prepare Tasks
 - 
-### 2) Categorize
+### Step 2) Categorize
  -
 ### 3) Select
 -
