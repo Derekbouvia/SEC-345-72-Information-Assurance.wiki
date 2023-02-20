@@ -60,5 +60,5 @@
 - Prioritize organizational systems with same impact levels
 ### Step 7) Monitor
 - Here the organizations and information systems privacy as well as security to support risk management decisions is monitored continuously. 
-### Prepare Tasks
+- ### Prepare Tasks
 - Develop and implement a strategy across the organization to monitor control effectiveness.
