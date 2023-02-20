@@ -54,7 +54,7 @@
 - Here the controls chosen for implementation are examined to see if they were done appropriately, make sure they are functioning as needed and are achieving the expected results as far as meeting security and privacy requirements for the system and organization.
 - ### Assess Tasks
 - Identify, document, and publish common controls by organizational systems.
-- ### Step 6) Authorize
+### Step 6) Authorize
 - Here organizational accountability is established. A top management official decides whether the security and privacy risk based on the usage of a system is acceptable to organizational operations and assets, people or other organizations.
 - ### Authorize Tasks
 - Prioritize organizational systems with same impact levels
