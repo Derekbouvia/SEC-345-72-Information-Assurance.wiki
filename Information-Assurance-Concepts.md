@@ -30,25 +30,24 @@
 
 ## Risk Management Framework
 
-- Description goes here
+- Risk Management Framework is a template or guideline use by companies to identify, eliminate and minimize risks. It was originally developed to protect information systems of the United States government by The National Institute of Standards and Technology.(NIST) 
 
 ## Seven Steps
 
-### Step 1
-
+### 1) Roles
 - 
-
-### Step 2
- 
+### 2) Strategies
+ -
+### 3) Organization
 -
-### Step 3
-
+### 4) Organizationally-Tailored
+Control Baselines and
+Cybersecurity Framework
+Profiles
 -
-
+### 5)
 -
-
+### 6)
 -
-
--
-
-
+### 7)
+- 
