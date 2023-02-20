@@ -47,15 +47,15 @@
 ### Prepare Tasks
 -
 ### Step 4) Implement
--
+- Here the controls outlined are implemented in the security and privacy strategies for the system and the organization, and the premises of the control implementation in a baseline configuration are recorded.
 ### Prepare Tasks
 -
 ### Step 5) Assess
--
+- Here the controls chosen for implementation are examined to see if they were done appropriately, make sure they are functioning as needed and are achieving the expected results as far as meeting security and privacy requirements for the system and organization.
 ### Prepare Tasks
 -
 ### Step 6) Authorize
--
+- Here organizational accountabiity is established 
 ### Prepare Tasks
 -
 ### Step 7) Monitor
