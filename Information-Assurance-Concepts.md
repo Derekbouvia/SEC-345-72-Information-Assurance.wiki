@@ -55,10 +55,10 @@
 ### Prepare Tasks
 -
 ### Step 6) Authorize
-- Here organizational accountabiity is established 
+- Here organizational accountability is established. A top management official decides whether the security and privacy risk based on the usage of a system is acceptable to organizational operations and assets, people or other organizations.
 ### Prepare Tasks
 -
 ### Step 7) Monitor
-- 
+- Here the organizations and information systems privacy as well as security to support risk management decisions is monitored continuously. 
 ### Prepare Tasks
 -
