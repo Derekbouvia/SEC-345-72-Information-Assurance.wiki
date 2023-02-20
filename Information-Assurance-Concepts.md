@@ -40,8 +40,7 @@
  -
 ### 3) Organization
 -
-### 4) Organizationally-Tailored Control Baselines and
-Cybersecurity Framework Profiles
+### 4) Organizationally-Tailored Control Baselines and Cybersecurity Framework Profiles
 -
 ### 5) Common Control Identification
 -
