@@ -39,14 +39,26 @@
 ### Prepare Tasks
 - 
 ### Step 2) Categorize
- - Serves to inform organizational risk management processes and tasks by identifying the negative effects on organizational operations and assets, other organizations, people, and the nation with regard to loss of CIA (Confidentiality, Integrity, Availability) of organizational systems as well as information processed, stored, and transmitted by those systems.
+- Serves to inform organizational risk management processes and tasks by identifying the negative effects on organizational operations and assets, other organizations, people, and the nation with regard to loss of CIA (Confidentiality, Integrity, Availability) of organizational systems as well as information processed, stored, and transmitted by those systems.
+### Prepare Tasks
+-
 ### Step 3) Select
+- Here is where the choosing, recording and customizing the controls that are required to safeguard information systems and organization in regards to the risk to organizational operations and assets, other prganizations, people and the country.
+### Prepare Tasks
 -
 ### Step 4) Implement
 -
+### Prepare Tasks
+-
 ### Step 5) Assess
+-
+### Prepare Tasks
 -
 ### Step 6) Authorize
 -
+### Prepare Tasks
+-
 ### Step 7) Monitor
 - 
+### Prepare Tasks
+-
