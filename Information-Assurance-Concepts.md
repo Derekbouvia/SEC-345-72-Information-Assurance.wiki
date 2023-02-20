@@ -40,13 +40,13 @@
 - 
 ### Step 2) Categorize
  -
-### 3) Select
+### Step 3) Select
 -
-### 4) Implement
+### Step 4) Implement
 -
-### 5) Assess
+### Step 5) Assess
 -
-### 6) Authorize
+### Step 6) Authorize
 -
-### 7) Monitor
+### Step 7) Monitor
 - 
